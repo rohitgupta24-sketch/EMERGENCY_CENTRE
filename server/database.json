@@ -1,0 +1,68 @@
+{
+  "database": "EmergencyCentreDB",
+  "version": "2.0.0",
+  "updatedAt": "2026-08-18T08:50:00.000Z",
+  "users": [
+    {
+      "userId": "DISP-1042",
+      "fullName": "Dispatcher Sarah Connor",
+      "email": "s.connor@emergencycentre.gov",
+      "password": "ems-command-2026",
+      "role": "Chief Dispatcher",
+      "department": "Central EMS Triage Division",
+      "chosenServices": [
+        "Ambulance Dispatch System",
+        "Dijkstra Route Optimization",
+        "Live GPS Fleet Telemetry",
+        "Hospital Trauma Bay Intake"
+      ],
+      "status": "ACTIVE",
+      "registeredAt": "2026-08-01T08:00:00.000Z",
+      "lastLoginAt": "2026-08-18T08:30:00.000Z"
+    },
+    {
+      "userId": "MED-402",
+      "fullName": "Lead Paramedic Dr. Marcus Vance",
+      "email": "m.vance@emergencycentre.gov",
+      "password": "ems-command-2026",
+      "role": "ALS Field Medic Lead",
+      "department": "Rapid Trauma Response Unit",
+      "chosenServices": [
+        "Ambulance Dispatch System",
+        "Live GPS Fleet Telemetry",
+        "Patient Vital ECG Telemetry"
+      ],
+      "status": "ACTIVE",
+      "registeredAt": "2026-08-05T10:30:00.000Z",
+      "lastLoginAt": "2026-08-18T08:15:00.000Z"
+    },
+    {
+      "userId": "ADMIN-001",
+      "fullName": "Director Alex Mercer",
+      "email": "a.mercer@emergencycentre.gov",
+      "password": "SAKEC",
+      "role": "System Administrator",
+      "department": "Metropolitan Emergency Command",
+      "chosenServices": [
+        "Ambulance Dispatch System",
+        "Dijkstra Route Optimization",
+        "Live GPS Fleet Telemetry",
+        "Patient Vital ECG Telemetry",
+        "Hospital Trauma Bay Intake",
+        "Fleet Maintenance Diagnostic Hub"
+      ],
+      "status": "ACTIVE",
+      "registeredAt": "2026-07-15T06:00:00.000Z",
+      "lastLoginAt": "2026-08-18T08:45:00.000Z"
+    }
+  ],
+  "activityLogs": [
+    {
+      "id": "LOG-1",
+      "userId": "DISP-1042",
+      "actionType": "USER_LOGIN",
+      "details": "Authenticated via Web Console",
+      "timestamp": "2026-08-18T08:30:00.000Z"
+    }
+  ]
+}
